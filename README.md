@@ -21,7 +21,7 @@ The site is a single page React app with client side routing. The routes are def
 The homepage is a stack of sections, in this order:
 
 - **Hero**: short intro, an experience list, what I'm focused on, and buttons for the projects page and my resume (`/JoshuaCohnResume.pdf`)
-- **Selected work**: two featured projects with a link to the full projects page
+- **Selected work**: three featured projects with a link to the full projects page
 - **About**: background and a technical skills list
 - **What I'm looking for next**: where I'm headed and what I care about in the work
 - **Beyond Tech**: sports, volunteering, the outdoors, cooking, Catan, and poetry
@@ -51,11 +51,13 @@ Some poems have a dedication, which shows up as a small info icon in the list an
 The projects shown on the site are not in this repo. Each one has its own repo and is deployed separately. Most are on their own joshbcohn.com subdomain, and the NHL simulator has its own domain:
 
 - https://hockeylotto.com
+- https://predictor.joshbcohn.com
 - https://casino.joshbcohn.com
 - https://scheduler.joshbcohn.com
 - https://autopick.joshbcohn.com
 - https://weekly.joshbcohn.com
 - https://wrapped.joshbcohn.com
+- https://flight.joshbcohn.com
 
 The beehive capstone demo is the one exception to the subdomain pattern. It is also a separate deployment, but it is served under https://joshbcohn.com/projects/beehive through a rewrite in `vercel.json`.
 
