@@ -47,12 +47,18 @@ export const allProjects: Project[] = [
         title: "NHL Game Predictor",
         type: "Machine Learning Web App",
         description:
-            "Built a system that uses public NHL data to train machine learning models that predict every NHL game: win probability, puck line, projected score and over/under, plus each team's projected starting goalie. A Python pipeline pulls fresh game-by-game stats every two hours and builds features like expected goals, rest, back-to-backs, travel distance and goalie form. Then it replays last season day by day to pick whichever model and feature set would have done best, the same way it would have run live. Goalies were the hardest part. I added a back-to-back rule that raised second-night starter accuracy from 31% to 75%, pulled in confirmed starters from Daily Faceoff, and used roster data to catch trades and likely injuries. Every game is graded automatically, and the record is shown next to a no-model baseline so the numbers stay honest. Across five replayed seasons it picks about 61% of games correctly, close to the roughly 62% ceiling research puts on single-game NHL prediction. It runs entirely on free tiers: Supabase triggers the pipeline on GitHub Actions and stores the results, and the React site is hosted on Vercel.",
+            "Built a machine learning system that predicts every NHL game before puck drop: win probability, puck line, projected score and over/under, plus each team's projected starting goalie. It started as my final project for a machine learning course at Drexel, where I classified wins from in-game team stats across 18 seasons. After I turned it in, I rebuilt it into a live forecasting tool. A Python pipeline pulls fresh game-by-game stats every two hours, builds features like expected goals, rest, back-to-backs, travel distance and goalie form, and picks its model by replaying last season day by day, the same way it would have run live. Goalies were the hardest part. A back-to-back rule raised second-night starter accuracy from 31% to 75%, and roster data catches trades and likely injuries. Every game is graded automatically and shown next to a no-model baseline so the numbers stay honest. Across five replayed seasons it picks about 61% of games correctly, close to the roughly 62% ceiling research puts on single-game NHL prediction.",
         summary:
-            "Built a system that uses public NHL data to train machine learning models (logistic regression and gradient boosting) that predict every NHL game, updating every two hours. It projects starting goalies using hockey-specific rules, like teams rarely starting the same goalie on back-to-back nights, which took second-night accuracy from 31% to 75%. It also checks every pick against a no-model baseline so the record stays honest. Across five replayed seasons it picks about 61% of games correctly, near the roughly 62% ceiling for single-game NHL prediction.",
-        stack: ["Python", "scikit-learn", "pandas", "React", "TypeScript", "Supabase", "PostgreSQL", "GitHub Actions", "Vercel"],
+            "A live machine learning system that predicts every NHL game, from win probability to starting goalies, and grades every pick against a no-model baseline.",
+        stack: ["Python", "scikit-learn", "pandas", "React", "TypeScript", "Supabase", "GitHub Actions"],
         link: "https://predictor.joshbcohn.com",
         linkLabel: "Open Predictor",
+        featured: true,
+        screenshot: {
+            src: "/screenshots/nhl-predictor",
+            alt: "NHL Game Predictor showing today's games with win probabilities, puck lines, projected scores and starting goalies.",
+            hiRes: true,
+        },
     },
     {
         slug: "beehive-monitoring",
@@ -104,7 +110,6 @@ export const allProjects: Project[] = [
         link: "https://scheduler.joshbcohn.com",
         linkLabel: "Open Scheduler",
         repo: "https://github.com/joshcohn27/od_new",
-        featured: true,
         screenshot: {
             src: "/screenshots/od-scheduler",
             alt: "OD Scheduler showing a generated night duty schedule with three staff on duty each night.",

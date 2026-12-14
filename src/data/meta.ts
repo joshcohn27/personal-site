@@ -24,7 +24,7 @@ export const pageMeta: Record<string, PageMeta> = {
     },
     "/projects/nhl-predictor": {
         title: "NHL Game Predictor | Josh Cohn",
-        description: "A system that uses public NHL data to train machine learning models (logistic regression and gradient boosting) that predict every NHL game.",
+        description: "Machine learning system that predicts every NHL game, with win probability, puck line, projected score, and starting goalies.",
     },
     "/projects/beehive-monitoring": {
         title: "Beehive Monitoring System | Josh Cohn",
