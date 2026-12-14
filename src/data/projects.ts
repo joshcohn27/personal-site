@@ -43,6 +43,18 @@ export interface DetailSection {
 // every project, including hidden ones; the site uses visibleProjects below
 export const allProjects: Project[] = [
     {
+        slug: "nhl-predictor",
+        title: "NHL Game Predictor",
+        type: "Machine Learning Web App",
+        description:
+            "Built a system that uses public NHL data to train machine learning models that predict every NHL game: win probability, puck line, projected score and over/under, plus each team's projected starting goalie. A Python pipeline pulls fresh game-by-game stats every two hours and builds features like expected goals, rest, back-to-backs, travel distance and goalie form. Then it replays last season day by day to pick whichever model and feature set would have done best, the same way it would have run live. Goalies were the hardest part. I added a back-to-back rule that raised second-night starter accuracy from 31% to 75%, pulled in confirmed starters from Daily Faceoff, and used roster data to catch trades and likely injuries. Every game is graded automatically, and the record is shown next to a no-model baseline so the numbers stay honest. Across five replayed seasons it picks about 61% of games correctly, close to the roughly 62% ceiling research puts on single-game NHL prediction. It runs entirely on free tiers: Supabase triggers the pipeline on GitHub Actions and stores the results, and the React site is hosted on Vercel.",
+        summary:
+            "Built a system that uses public NHL data to train machine learning models (logistic regression and gradient boosting) that predict every NHL game, updating every two hours. It projects starting goalies using hockey-specific rules, like teams rarely starting the same goalie on back-to-back nights, which took second-night accuracy from 31% to 75%. It also checks every pick against a no-model baseline so the record stays honest. Across five replayed seasons it picks about 61% of games correctly, near the roughly 62% ceiling for single-game NHL prediction.",
+        stack: ["Python", "scikit-learn", "pandas", "React", "TypeScript", "Supabase", "PostgreSQL", "GitHub Actions", "Vercel"],
+        // live url and screenshot still to come; the button shows once link is set
+        linkLabel: "Open Predictor",
+    },
+    {
         slug: "beehive-monitoring",
         title: "Beehive Monitoring System",
         type: "Undergrad Senior Capstone",

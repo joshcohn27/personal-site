@@ -22,6 +22,10 @@ export const pageMeta: Record<string, PageMeta> = {
         title: "Poetry | Josh Cohn",
         description: "Personal, unfiltered, self-published poetry.",
     },
+    "/projects/nhl-predictor": {
+        title: "NHL Game Predictor | Josh Cohn",
+        description: "A system that uses public NHL data to train machine learning models (logistic regression and gradient boosting) that predict every NHL game.",
+    },
     "/projects/beehive-monitoring": {
         title: "Beehive Monitoring System | Josh Cohn",
         description: "Senior capstone that turned physical beehive sensor data into a React dashboard for inspections, observations, and hive conditions.",
