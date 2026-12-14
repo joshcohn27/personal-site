@@ -51,7 +51,7 @@ export const allProjects: Project[] = [
         summary:
             "Built a system that uses public NHL data to train machine learning models (logistic regression and gradient boosting) that predict every NHL game, updating every two hours. It projects starting goalies using hockey-specific rules, like teams rarely starting the same goalie on back-to-back nights, which took second-night accuracy from 31% to 75%. It also checks every pick against a no-model baseline so the record stays honest. Across five replayed seasons it picks about 61% of games correctly, near the roughly 62% ceiling for single-game NHL prediction.",
         stack: ["Python", "scikit-learn", "pandas", "React", "TypeScript", "Supabase", "PostgreSQL", "GitHub Actions", "Vercel"],
-        // live url and screenshot still to come; the button shows once link is set
+        link: "https://predictor.joshbcohn.com",
         linkLabel: "Open Predictor",
     },
     {
